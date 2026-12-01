@@ -106,7 +106,7 @@ chrono-tz = "^0"
 tracing = "^0"
 tracing-subscriber = { version = "^0", features = ["env-filter", "json"] }
 prometheus = { version = "^0", default-features = false }
-cookie = { version = "0.17.0" }
+cookie = { version = "0.18.3" }
 phf = { version = "0.11", features = ["macros"] }
 rust-embed = "^6"
 mime_guess = "^2"
@@ -116,7 +116,7 @@ argon2 = "^0"
 quick_cache = "^0"
 rand = "0.8.5"
 rand_core = { version = "^0", features = ["std"] }
-magic-crypt = "^3"
+magic-crypt = "^4"
 git-version = "^0"
 rustpython-parser = "0.2.0"
 cron = "^0"
@@ -133,7 +133,7 @@ tokio-util = { version = "^0", features = ["io"] }
 json-pointer = "^0"
 itertools = "^0"
 regex = "^1"
-deno_fetch = "0.139.0"
+deno_fetch = "0.145.0"
 deno_console = "0.115.0"
 deno_url = "0.115.0"
 deno_webidl = "0.115.0"
@@ -168,7 +168,7 @@ lazy_static = "1.4.0"
 serde_derive = "1.0.147"
 const_format = { version = "0.2", features = ["rust_1_64", "rust_1_51"] }
 dyn-iter = "0.2.0"
-rsa = "0.7.2"
+rsa = "0.9.2"
 async-stripe = { version = "0.14", features = [
     "runtime-tokio-hyper",
     "checkout",
@@ -191,6 +191,6 @@ native-tls = "^0"
 samael = { version = "0.0.12", features = ["xmlsec"] }
 gcp_auth = "0.9.0"
 rust_decimal = { version = "1.31.0", features = ["db-postgres"]}
-jsonwebtoken = "8.3.0"
+jsonwebtoken = "12.0.0"
 pem = "3.0.1"
 nix = { version = "0.27.1", features = ["process", "signal"] }
